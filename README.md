@@ -15,7 +15,7 @@ Une API REST de gestion de tâches, écrite en Python avec **FastAPI** et **SQLi
 Prérequis : Python 3.12 ou plus récent.
 
 ```bash
-git clone https://github.com/VOTRE-UTILISATEUR/taskflow-api.git
+git clone https://github.com/Yasmine123842/taskflow-api.git
 cd taskflow-api
 
 python -m venv .venv
